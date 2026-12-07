@@ -1,8 +1,8 @@
-# Simwear｜美国市场 B2B 英文站 SEO
+# Swimwear｜美国市场 B2B 英文站 SEO
 
 面向美国小型泳衣品牌的个人 SEO 作品集。从竞品分析和关键词研究出发，规划首批 9 个英文页面，使用 WordPress 搭建并通过 GitHub Pages 发布静态演示站。
 
-**[查看上线站点](https://shuangyuyang945-hub.github.io/simwear-fabric-portfolio/)** · **[查看尼龙氨纶面料分类页](https://shuangyuyang945-hub.github.io/simwear-fabric-portfolio/swimwear-fabrics/nylon-spandex/)**
+**[查看上线站点](https://shuangyuyang945-hub.github.io/swimwear-fabric-portfolio/)** · **[查看尼龙氨纶面料分类页](https://shuangyuyang945-hub.github.io/swimwear-fabric-portfolio/swimwear-fabrics/nylon-spandex/)**
 
 ## 研究成果
 
