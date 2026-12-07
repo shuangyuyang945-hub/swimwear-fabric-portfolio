@@ -1,0 +1,23 @@
+body { overflow-wrap: break-word; }
+.publish-header, .publish-footer { padding: 1rem max(1rem, calc((100% - 72rem)/2)); background: #fff; }
+.publish-header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem 2rem; flex-wrap: wrap; border-bottom: 1px solid #d9e1dc; }
+.publish-header nav { display: flex; gap: .5rem 1.5rem; flex-wrap: wrap; }
+.publish-header a { color: #132d2a; text-decoration: none; }
+.publish-header a:hover, .publish-header a:focus-visible { text-decoration: underline; }
+.publish-brand { font-size: 1.35rem; font-weight: 700; }
+.publish-footer { border-top: 1px solid #d9e1dc; text-align: center; }
+.publish-skip { position: absolute; top: .4rem; left: .4rem; background: #fff; padding: .5rem; transform: translateY(-160%); z-index: 3; }
+.publish-skip:focus { transform: none; }
+.publish-demo { max-width: 46rem; margin: 2rem auto; padding: 1rem; display: grid; gap: .6rem; }
+.publish-demo input, .publish-demo select, .publish-demo textarea { width: 100%; font: inherit; color: #132d2a; padding: .5rem; background: #fff; border: 1px solid #73847d; }
+.publish-demo button { justify-self: start; font: inherit; font-weight: 700; background: #173c36; border: 0; color: #fff; border-radius: .25rem; padding: .6rem .9rem; cursor: pointer; }
+.publish-demo h2 { margin-bottom: 0; }
+main .wp-block-table { overflow-x: auto; }
+main .simwear-reference-texture { position: relative; overflow: hidden; aspect-ratio: 1.6; }
+main .simwear-reference-texture img { position: absolute; max-width: none; width: 200%; height: 100%; object-fit: cover; }
+main .simwear-reference-texture.crop-left img { left: 0; }
+main .simwear-reference-texture.crop-right img { right: 0; }
+@media (max-width: 650px) {
+  .wp-block-columns { flex-wrap: wrap; }
+  .publish-header { gap: .25rem 1rem; }
+}
